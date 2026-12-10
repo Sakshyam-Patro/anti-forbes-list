@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T06:52:47.487338Z",
+  "generated_at": "2026-12-10T10:33:05.895814Z",
   "methodology_version": "1.2.0",
   "baseline_date": "2025-12-31",
   "companies": {
@@ -11,7 +11,7 @@
       "shares_outstanding": 593000000.0,
       "shares_as_of": "2026-09-30",
       "shares_source": "us-gaap:WeightedAverageNumberOfSharesOutstandingBasic",
-      "prev_close_usd": 185.75999450683594
+      "prev_close_usd": 189.5800018310547
     },
     "alphabet": {
       "name": "Alphabet Inc.",
@@ -21,7 +21,7 @@
       "shares_outstanding": 12294000000.0,
       "shares_as_of": "2026-09-30",
       "shares_source": "us-gaap:CommonStockSharesOutstanding",
-      "prev_close_usd": 284.54998779296875
+      "prev_close_usd": 282.5400085449219
     },
     "amazon": {
       "name": "Amazon.com, Inc.",
@@ -31,7 +31,7 @@
       "shares_outstanding": 10813138306.0,
       "shares_as_of": "2026-10-21",
       "shares_source": "dei:EntityCommonStockSharesOutstanding",
-      "prev_close_usd": 259.42999267578125
+      "prev_close_usd": 257.54998779296875
     },
     "berkshire": {
       "name": "Berkshire Hathaway Inc.",
@@ -41,7 +41,7 @@
       "shares_outstanding": 2157185889.0,
       "shares_as_of": "2026-06-12",
       "shares_source": "override",
-      "prev_close_usd": 577.3699951171875
+      "prev_close_usd": 571.489990234375
     },
     "blackstone": {
       "name": "Blackstone Inc.",
@@ -51,7 +51,7 @@
       "shares_outstanding": 751115317.0,
       "shares_as_of": "2026-10-30",
       "shares_source": "dei:EntityCommonStockSharesOutstanding",
-      "prev_close_usd": 120.2300033569336
+      "prev_close_usd": 118.93000030517578
     },
     "block": {
       "name": "Block, Inc.",
@@ -61,7 +61,7 @@
       "shares_outstanding": 602507000.0,
       "shares_as_of": "2026-09-30",
       "shares_source": "us-gaap:WeightedAverageNumberOfSharesOutstandingBasic",
-      "prev_close_usd": 77.83999633789062
+      "prev_close_usd": 77.5199966430664
     },
     "coinbase": {
       "name": "Coinbase Global, Inc.",
@@ -71,7 +71,7 @@
       "shares_outstanding": 264756000.0,
       "shares_as_of": "2026-09-30",
       "shares_source": "us-gaap:CommonStockSharesOutstanding",
-      "prev_close_usd": 98.66999816894531
+      "prev_close_usd": 107.38999938964844
     },
     "dell": {
       "name": "Dell Technologies Inc.",
@@ -81,7 +81,7 @@
       "shares_outstanding": 631000000.0,
       "shares_as_of": "2026-10-30",
       "shares_source": "us-gaap:CommonStockSharesOutstanding",
-      "prev_close_usd": 341.989990234375
+      "prev_close_usd": 354.010009765625
     },
     "doordash": {
       "name": "DoorDash, Inc.",
@@ -91,7 +91,7 @@
       "shares_outstanding": 434750000.0,
       "shares_as_of": "2026-09-30",
       "shares_source": "us-gaap:WeightedAverageNumberOfSharesOutstandingBasic",
-      "prev_close_usd": 174.0399932861328
+      "prev_close_usd": 172.5050048828125
     },
     "dropbox": {
       "name": "Dropbox, Inc.",
@@ -101,7 +101,7 @@
       "shares_outstanding": 226000000.0,
       "shares_as_of": "2026-09-30",
       "shares_source": "us-gaap:WeightedAverageNumberOfSharesOutstandingBasic",
-      "prev_close_usd": 39.25
+      "prev_close_usd": 37.869998931884766
     },
     "interactive-brokers": {
       "name": "Interactive Brokers Group, Inc.",
@@ -111,7 +111,7 @@
       "shares_outstanding": 445616477.0,
       "shares_as_of": "2026-06-12",
       "shares_source": "override",
-      "prev_close_usd": 77.9800033569336
+      "prev_close_usd": 79.7300033569336
     },
     "meta": {
       "name": "Meta Platforms, Inc.",
@@ -121,7 +121,7 @@
       "shares_outstanding": 2552000000.0,
       "shares_as_of": "2026-09-30",
       "shares_source": "us-gaap:WeightedAverageNumberOfSharesOutstandingBasic",
-      "prev_close_usd": 660.6199951171875
+      "prev_close_usd": 651.1699829101562
     },
     "microsoft": {
       "name": "Microsoft Corporation",
@@ -131,7 +131,7 @@
       "shares_outstanding": 7426194552.0,
       "shares_as_of": "2026-10-22",
       "shares_source": "dei:EntityCommonStockSharesOutstanding",
-      "prev_close_usd": 476.8800048828125
+      "prev_close_usd": 457.8900146484375
     },
     "netflix": {
       "name": "Netflix, Inc.",
@@ -141,7 +141,7 @@
       "shares_outstanding": 4106325903.0,
       "shares_as_of": "2026-09-30",
       "shares_source": "dei:EntityCommonStockSharesOutstanding",
-      "prev_close_usd": 59.459999084472656
+      "prev_close_usd": 59.939998626708984
     },
     "nike": {
       "name": "NIKE, Inc.",
@@ -151,17 +151,17 @@
       "shares_outstanding": 1480887033.0,
       "shares_as_of": "2026-06-12",
       "shares_source": "override",
-      "prev_close_usd": 34.380001068115234
+      "prev_close_usd": 35.25
     },
     "nvidia": {
       "name": "NVIDIA Corporation",
       "ticker": "NVDA",
       "bessembinder_wc_usd": 4575344917000.0,
       "baseline_close_usd": 186.5,
-      "shares_outstanding": 24100000000.0,
-      "shares_as_of": "2026-08-21",
+      "shares_outstanding": 24000000000.0,
+      "shares_as_of": "2026-12-07",
       "shares_source": "dei:EntityCommonStockSharesOutstanding",
-      "prev_close_usd": 129.86000061035156
+      "prev_close_usd": 132.82000732421875
     },
     "oracle": {
       "name": "Oracle Corporation",
@@ -171,7 +171,7 @@
       "shares_outstanding": 3023736000.0,
       "shares_as_of": "2026-09-07",
       "shares_source": "dei:EntityCommonStockSharesOutstanding",
-      "prev_close_usd": 97.18000030517578
+      "prev_close_usd": 99.3499984741211
     },
     "palantir": {
       "name": "Palantir Technologies Inc.",
@@ -181,7 +181,7 @@
       "shares_outstanding": 2409153000.0,
       "shares_as_of": "2026-09-30",
       "shares_source": "us-gaap:CommonStockSharesOutstanding",
-      "prev_close_usd": 184.4199981689453
+      "prev_close_usd": 188.41000366210938
     },
     "salesforce": {
       "name": "Salesforce, Inc.",
@@ -191,7 +191,7 @@
       "shares_outstanding": 796000000.0,
       "shares_as_of": "2026-11-27",
       "shares_source": "dei:EntityCommonStockSharesOutstanding",
-      "prev_close_usd": 183.3800048828125
+      "prev_close_usd": 174.77000427246094
     },
     "snap": {
       "name": "Snap Inc.",
@@ -201,7 +201,7 @@
       "shares_outstanding": 1760238000.0,
       "shares_as_of": "2026-09-30",
       "shares_source": "us-gaap:CommonStockSharesOutstanding",
-      "prev_close_usd": 5.309999942779541
+      "prev_close_usd": 5.329999923706055
     },
     "spacex": {
       "name": "Space Exploration Technologies Corp.",
@@ -211,7 +211,7 @@
       "shares_outstanding": 13090853965.0,
       "shares_as_of": "2026-07-11",
       "shares_source": "override",
-      "prev_close_usd": 135.1300048828125
+      "prev_close_usd": 137.97999572753906
     },
     "tesla": {
       "name": "Tesla, Inc.",
@@ -221,7 +221,7 @@
       "shares_outstanding": 3952757946.0,
       "shares_as_of": "2026-10-15",
       "shares_source": "dei:EntityCommonStockSharesOutstanding",
-      "prev_close_usd": 364.70001220703125
+      "prev_close_usd": 349.0199890136719
     },
     "walmart": {
       "name": "Walmart Inc.",
@@ -231,7 +231,7 @@
       "shares_outstanding": 7918469898.0,
       "shares_as_of": "2026-11-25",
       "shares_source": "dei:EntityCommonStockSharesOutstanding",
-      "prev_close_usd": 126.30999755859375
+      "prev_close_usd": 126.22000122070312
     },
     "workday": {
       "name": "Workday, Inc.",
@@ -241,7 +241,7 @@
       "shares_outstanding": 249685551.0,
       "shares_as_of": "2026-06-12",
       "shares_source": "override",
-      "prev_close_usd": 176.39999389648438
+      "prev_close_usd": 172.24000549316406
     },
     "zscaler": {
       "name": "Zscaler, Inc.",
@@ -251,144 +251,144 @@
       "shares_outstanding": 164128710.0,
       "shares_as_of": "2026-11-25",
       "shares_source": "dei:EntityCommonStockSharesOutstanding",
-      "prev_close_usd": 287.3599853515625
+      "prev_close_usd": 275.07000732421875
     }
   },
   "founders": {
     "alexander-karp": {
       "name": "Alex Karp",
-      "forbes_net_worth_usd": 19123515000.0,
-      "forbes_as_of": "2026-12-07"
+      "forbes_net_worth_usd": 19752732000.0,
+      "forbes_as_of": "2026-12-09"
     },
     "aneel-bhusri": {
       "name": "Aneel Bhusri",
-      "forbes_net_worth_usd": 2541605000.0,
-      "forbes_as_of": "2026-12-07"
+      "forbes_net_worth_usd": 2566163000.0,
+      "forbes_as_of": "2026-12-09"
     },
     "bill-gates": {
       "name": "Bill Gates",
-      "forbes_net_worth_usd": 119666726000.0,
-      "forbes_as_of": "2026-12-07"
+      "forbes_net_worth_usd": 119772816000.0,
+      "forbes_as_of": "2026-12-09"
     },
     "bobby-murphy": {
       "name": "Bobby Murphy",
-      "forbes_net_worth_usd": 1624156000.0,
-      "forbes_as_of": "2026-12-07"
+      "forbes_net_worth_usd": 1613931000.0,
+      "forbes_as_of": "2026-12-09"
     },
     "brian-armstrong": {
       "name": "Brian Armstrong",
-      "forbes_net_worth_usd": 5082161000.0,
-      "forbes_as_of": "2026-12-07"
+      "forbes_net_worth_usd": 5381622000.0,
+      "forbes_as_of": "2026-12-09"
     },
     "brian-chesky": {
       "name": "Brian Chesky",
-      "forbes_net_worth_usd": 12488589000.0,
-      "forbes_as_of": "2026-12-07"
+      "forbes_net_worth_usd": 12836762000.0,
+      "forbes_as_of": "2026-12-09"
     },
     "david-duffield": {
       "name": "David Duffield",
-      "forbes_net_worth_usd": 10653697000.0,
-      "forbes_as_of": "2026-12-07"
+      "forbes_net_worth_usd": 10758987000.0,
+      "forbes_as_of": "2026-12-09"
     },
     "drew-houston": {
       "name": "Drew Houston",
-      "forbes_net_worth_usd": 2777072000.0,
-      "forbes_as_of": "2026-12-07"
+      "forbes_net_worth_usd": 2872122000.0,
+      "forbes_as_of": "2026-12-09"
     },
     "elon-musk": {
       "name": "Elon Musk",
-      "forbes_net_worth_usd": 858913352000.0,
-      "forbes_as_of": "2026-12-07"
+      "forbes_net_worth_usd": 856672421000.0,
+      "forbes_as_of": "2026-12-09"
     },
     "evan-spiegel": {
       "name": "Evan Spiegel",
-      "forbes_net_worth_usd": 2225526000.0,
-      "forbes_as_of": "2026-12-07"
+      "forbes_net_worth_usd": 2216224000.0,
+      "forbes_as_of": "2026-12-09"
     },
     "jack-dorsey": {
       "name": "Jack Dorsey",
-      "forbes_net_worth_usd": 7135499000.0,
-      "forbes_as_of": "2026-12-07"
+      "forbes_net_worth_usd": 7240165000.0,
+      "forbes_as_of": "2026-12-09"
     },
     "jay-chaudhry": {
       "name": "Jay Chaudhry",
-      "forbes_net_worth_usd": 16814663000.0,
-      "forbes_as_of": "2026-12-07"
+      "forbes_net_worth_usd": 16278883000.0,
+      "forbes_as_of": "2026-12-09"
     },
     "jeff-bezos": {
       "name": "Jeff Bezos",
-      "forbes_net_worth_usd": 373647798000.0,
-      "forbes_as_of": "2026-12-07"
+      "forbes_net_worth_usd": 377986466000.0,
+      "forbes_as_of": "2026-12-09"
     },
     "jensen-huang": {
       "name": "Jensen Huang",
-      "forbes_net_worth_usd": 121421536000.0,
-      "forbes_as_of": "2026-12-07"
+      "forbes_net_worth_usd": 113798194000.0,
+      "forbes_as_of": "2026-12-09"
     },
     "larry-ellison": {
       "name": "Larry Ellison",
-      "forbes_net_worth_usd": 136087192000.00002,
-      "forbes_as_of": "2026-12-07"
+      "forbes_net_worth_usd": 134359462000.0,
+      "forbes_as_of": "2026-12-09"
     },
     "larry-page": {
       "name": "Larry Page",
-      "forbes_net_worth_usd": 236105838000.0,
-      "forbes_as_of": "2026-12-07"
+      "forbes_net_worth_usd": 235289935000.0,
+      "forbes_as_of": "2026-12-09"
     },
     "marc-benioff": {
       "name": "Marc Benioff",
-      "forbes_net_worth_usd": 7897089000.0,
-      "forbes_as_of": "2026-12-07"
+      "forbes_net_worth_usd": 7967624000.0,
+      "forbes_as_of": "2026-12-09"
     },
     "mark-zuckerberg": {
       "name": "Mark Zuckerberg",
-      "forbes_net_worth_usd": 215005338000.0,
-      "forbes_as_of": "2026-12-07"
+      "forbes_net_worth_usd": 226821568000.0,
+      "forbes_as_of": "2026-12-09"
     },
     "michael-dell": {
       "name": "Michael Dell",
-      "forbes_net_worth_usd": 200382602000.0,
-      "forbes_as_of": "2026-12-07"
+      "forbes_net_worth_usd": 195651348000.0,
+      "forbes_as_of": "2026-12-09"
     },
     "peter-thiel": {
       "name": "Peter Thiel",
-      "forbes_net_worth_usd": 34527836000.0,
-      "forbes_as_of": "2026-12-07"
+      "forbes_net_worth_usd": 35395584000.0,
+      "forbes_as_of": "2026-12-09"
     },
     "phil-knight": {
       "name": "Phil Knight",
-      "forbes_net_worth_usd": 24700648000.0,
-      "forbes_as_of": "2026-12-07"
+      "forbes_net_worth_usd": 24590921000.0,
+      "forbes_as_of": "2026-12-09"
     },
     "reed-hastings": {
       "name": "Reed Hastings",
-      "forbes_net_worth_usd": 3952240000.0,
-      "forbes_as_of": "2026-12-07"
+      "forbes_net_worth_usd": 4007942000.0,
+      "forbes_as_of": "2026-12-09"
     },
     "sergey-brin": {
       "name": "Sergey Brin",
-      "forbes_net_worth_usd": 217370024000.0,
-      "forbes_as_of": "2026-12-07"
+      "forbes_net_worth_usd": 216620853000.0,
+      "forbes_as_of": "2026-12-09"
     },
     "stephen-schwarzman": {
       "name": "Stephen Schwarzman",
-      "forbes_net_worth_usd": 42884676000.0,
-      "forbes_as_of": "2026-12-07"
+      "forbes_net_worth_usd": 42482001000.0,
+      "forbes_as_of": "2026-12-09"
     },
     "thomas-peterffy": {
       "name": "Thomas Peterffy",
-      "forbes_net_worth_usd": 87939475000.0,
-      "forbes_as_of": "2026-12-07"
+      "forbes_net_worth_usd": 91129944000.0,
+      "forbes_as_of": "2026-12-09"
     },
     "tony-xu": {
       "name": "Tony Xu",
-      "forbes_net_worth_usd": 1641004000.0,
-      "forbes_as_of": "2026-12-07"
+      "forbes_net_worth_usd": 1660911000.0,
+      "forbes_as_of": "2026-12-09"
     },
     "walton-family": {
       "name": "Walton family",
-      "forbes_net_worth_usd": 505577313000.0,
-      "forbes_as_of": "2026-12-07"
+      "forbes_net_worth_usd": 504154083000.0,
+      "forbes_as_of": "2026-12-09"
     },
     "warren-buffett": {
       "name": "Warren Buffett",
