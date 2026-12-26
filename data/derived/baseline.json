@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:40:38.983056Z",
+  "generated_at": "2026-12-26T02:27:56.701919Z",
   "methodology_version": "1.2.0",
   "baseline_date": "2025-12-31",
   "companies": {
@@ -257,138 +257,138 @@
   "founders": {
     "alexander-karp": {
       "name": "Alex Karp",
-      "forbes_net_worth_usd": 22018878000.0,
-      "forbes_as_of": "2026-12-24"
+      "forbes_net_worth_usd": 22050823000.0,
+      "forbes_as_of": "2026-12-25"
     },
     "aneel-bhusri": {
       "name": "Aneel Bhusri",
-      "forbes_net_worth_usd": 2449940000.0,
-      "forbes_as_of": "2026-12-24"
+      "forbes_net_worth_usd": 2486350000.0,
+      "forbes_as_of": "2026-12-25"
     },
     "bill-gates": {
       "name": "Bill Gates",
-      "forbes_net_worth_usd": 118187124000.0,
-      "forbes_as_of": "2026-12-24"
+      "forbes_net_worth_usd": 118767147000.0,
+      "forbes_as_of": "2026-12-25"
     },
     "bobby-murphy": {
       "name": "Bobby Murphy",
-      "forbes_net_worth_usd": 1700845000.0,
-      "forbes_as_of": "2026-12-24"
+      "forbes_net_worth_usd": 1705958000.0,
+      "forbes_as_of": "2026-12-25"
     },
     "brian-armstrong": {
       "name": "Brian Armstrong",
-      "forbes_net_worth_usd": 5363695000.0,
-      "forbes_as_of": "2026-12-24"
+      "forbes_net_worth_usd": 5505888000.0,
+      "forbes_as_of": "2026-12-25"
     },
     "brian-chesky": {
       "name": "Brian Chesky",
-      "forbes_net_worth_usd": 12694865000.0,
-      "forbes_as_of": "2026-12-24"
+      "forbes_net_worth_usd": 12761872000.0,
+      "forbes_as_of": "2026-12-25"
     },
     "david-duffield": {
       "name": "David Duffield",
-      "forbes_net_worth_usd": 10260689000.0,
-      "forbes_as_of": "2026-12-24"
+      "forbes_net_worth_usd": 10288966000.0,
+      "forbes_as_of": "2026-12-25"
     },
     "drew-houston": {
       "name": "Drew Houston",
-      "forbes_net_worth_usd": 2638075000.0,
-      "forbes_as_of": "2026-12-24"
+      "forbes_net_worth_usd": 2642239000.0,
+      "forbes_as_of": "2026-12-25"
     },
     "elon-musk": {
       "name": "Elon Musk",
-      "forbes_net_worth_usd": 967943171000.0,
-      "forbes_as_of": "2026-12-24"
+      "forbes_net_worth_usd": 968970900000.0,
+      "forbes_as_of": "2026-12-25"
     },
     "evan-spiegel": {
       "name": "Evan Spiegel",
-      "forbes_net_worth_usd": 2295290000.0,
-      "forbes_as_of": "2026-12-24"
+      "forbes_net_worth_usd": 2299941000.0,
+      "forbes_as_of": "2026-12-25"
     },
     "jack-dorsey": {
       "name": "Jack Dorsey",
-      "forbes_net_worth_usd": 7432744000.0,
-      "forbes_as_of": "2026-12-24"
+      "forbes_net_worth_usd": 7460360000.0,
+      "forbes_as_of": "2026-12-25"
     },
     "jay-chaudhry": {
       "name": "Jay Chaudhry",
-      "forbes_net_worth_usd": 16272171000.0,
-      "forbes_as_of": "2026-12-24"
+      "forbes_net_worth_usd": 16394092000.0,
+      "forbes_as_of": "2026-12-25"
     },
     "jeff-bezos": {
       "name": "Jeff Bezos",
-      "forbes_net_worth_usd": 390189520000.0,
-      "forbes_as_of": "2026-12-24"
+      "forbes_net_worth_usd": 391046650000.0,
+      "forbes_as_of": "2026-12-25"
     },
     "jensen-huang": {
       "name": "Jensen Huang",
-      "forbes_net_worth_usd": 123125076000.0,
-      "forbes_as_of": "2026-12-24"
+      "forbes_net_worth_usd": 123993881000.0,
+      "forbes_as_of": "2026-12-25"
     },
     "larry-ellison": {
       "name": "Larry Ellison",
-      "forbes_net_worth_usd": 158517103000.0,
-      "forbes_as_of": "2026-12-24"
+      "forbes_net_worth_usd": 161001314000.0,
+      "forbes_as_of": "2026-12-25"
     },
     "larry-page": {
       "name": "Larry Page",
-      "forbes_net_worth_usd": 239312740000.0,
-      "forbes_as_of": "2026-12-24"
+      "forbes_net_worth_usd": 242118054000.0,
+      "forbes_as_of": "2026-12-25"
     },
     "marc-benioff": {
       "name": "Marc Benioff",
-      "forbes_net_worth_usd": 7307671000.0,
-      "forbes_as_of": "2026-12-24"
+      "forbes_net_worth_usd": 7371377000.0,
+      "forbes_as_of": "2026-12-25"
     },
     "mark-zuckerberg": {
       "name": "Mark Zuckerberg",
-      "forbes_net_worth_usd": 250372816000.0,
-      "forbes_as_of": "2026-12-24"
+      "forbes_net_worth_usd": 252629810000.0,
+      "forbes_as_of": "2026-12-25"
     },
     "michael-dell": {
       "name": "Michael Dell",
-      "forbes_net_worth_usd": 215714476000.0,
-      "forbes_as_of": "2026-12-24"
+      "forbes_net_worth_usd": 218134462000.0,
+      "forbes_as_of": "2026-12-25"
     },
     "peter-thiel": {
       "name": "Peter Thiel",
-      "forbes_net_worth_usd": 39196904000.0,
-      "forbes_as_of": "2026-12-24"
+      "forbes_net_worth_usd": 39247420000.0,
+      "forbes_as_of": "2026-12-25"
     },
     "phil-knight": {
       "name": "Phil Knight",
-      "forbes_net_worth_usd": 24173349000.0,
-      "forbes_as_of": "2026-12-24"
+      "forbes_net_worth_usd": 24258692000.0,
+      "forbes_as_of": "2026-12-25"
     },
     "reed-hastings": {
       "name": "Reed Hastings",
-      "forbes_net_worth_usd": 4208469000.0,
-      "forbes_as_of": "2026-12-24"
+      "forbes_net_worth_usd": 4240392000.0,
+      "forbes_as_of": "2026-12-25"
     },
     "sergey-brin": {
       "name": "Sergey Brin",
-      "forbes_net_worth_usd": 220315355000.0,
-      "forbes_as_of": "2026-12-24"
+      "forbes_net_worth_usd": 222891762000.0,
+      "forbes_as_of": "2026-12-25"
     },
     "stephen-schwarzman": {
       "name": "Stephen Schwarzman",
-      "forbes_net_worth_usd": 40867267000.0,
-      "forbes_as_of": "2026-12-24"
+      "forbes_net_worth_usd": 41369712000.0,
+      "forbes_as_of": "2026-12-25"
     },
     "thomas-peterffy": {
       "name": "Thomas Peterffy",
-      "forbes_net_worth_usd": 95638133000.0,
-      "forbes_as_of": "2026-12-24"
+      "forbes_net_worth_usd": 96443203000.0,
+      "forbes_as_of": "2026-12-25"
     },
     "tony-xu": {
       "name": "Tony Xu",
-      "forbes_net_worth_usd": 1664667000.0,
-      "forbes_as_of": "2026-12-24"
+      "forbes_net_worth_usd": 1685701000.0,
+      "forbes_as_of": "2026-12-25"
     },
     "walton-family": {
       "name": "Walton family",
-      "forbes_net_worth_usd": 494930744000.0,
-      "forbes_as_of": "2026-12-24"
+      "forbes_net_worth_usd": 499174921000.0,
+      "forbes_as_of": "2026-12-25"
     },
     "warren-buffett": {
       "name": "Warren Buffett",
